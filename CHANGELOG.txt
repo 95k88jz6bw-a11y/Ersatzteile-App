@@ -1,3 +1,5 @@
+V3.0.2 – 17.12.2026: Drucken öffnet keine neue Seite mehr (auf dem iPhone kam man daraus nicht zurück). Stattdessen Vorschau in der App mit „‹ Zurück“ und „Drucken / PDF“; gedruckt wird nur der Bericht.
+
 V3.0.1 – 17.12.2026: Kasten „Ausgeführte Arbeiten / Einbauteile“ im Druck passt seine Höhe dem Inhalt an (kein großer leerer Kasten mehr bei wenig Text; bei viel Text/vielen Teilen wächst er und läuft auf Seite 2 weiter). Ort/Datum/Unterschrift und Fußzeile bleiben unten auf der Seite.
 
 V3.0 – 17.12.2026: Gedruckter Montagebericht im Layout des GHD-Formulars (Briefkopf, Anschriftfeld, Maschinentyp/Maschinen-Nr./Betriebsstunden/Monteur(e), Kasten Ausgeführte Arbeiten / Einbauteile, Arbeitsstunden-Zeilen, Fahrt-/Reisezeit, Ort/Datum/Unterschrift, Fußzeile). Neue Berichtsfelder: Maschinentyp, Maschinen-Nr. und Betriebsstunden getrennt (Übernahme aus Stammdaten), Ihr Auftrag vom, Auftrag erteilt durch, Ort und Datum der Unterschrift (Datum wird beim Unterschreiben gesetzt). Alte Berichte bleiben lesbar.

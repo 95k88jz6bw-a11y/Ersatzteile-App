@@ -1,4 +1,4 @@
-GHD Monteurs-App V3.0.1 – Testversion
+GHD Monteurs-App V3.0.2 – Testversion
 Installation: ZIP entpacken, alle Dateien in bestehendes GitHub-Pages-Repository hochladen. Vorher JSON-Sicherung exportieren. Gleicher Browser und gleiche URL erhalten normalerweise den bisherigen lokalen Speicher. Nur Testdaten verwenden.
 Excel: Stammdaten / Excel öffnen, Typ auswählen, Vorlage herunterladen. Nummern als Text formatieren. Erstes Tabellenblatt, .xlsx, keine Makros. Vorhandene Nummern können aktualisiert oder übersprungen werden. Import komprimierter Excel-Dateien benötigt einen aktuellen Browser mit DecompressionStream deflate-raw. Export offline.
 Offen: Dropbox, Fotos, Barcode-Scan, KI, direkte Stammdaten-Zuordnung zu Berichten, revisionssichere Unterschriften, vollständig originalgetreues PDF-Layout. PDF über Druckdialog. Keine produktive Freigabe. Kein iPhone-Test.
